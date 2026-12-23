@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+# datasets, checkpoints and generated media are never committed
+ext_data/
+kvasir-split/
+hyper-kvasir-sample/
+hyperkvasir-clips*/
+gi3d-synthetic/
+artifacts_*/
+benchmark_*/
+logs/
+*.pth
+*.pt
+*.npz
+*.mp4
+*.avi
