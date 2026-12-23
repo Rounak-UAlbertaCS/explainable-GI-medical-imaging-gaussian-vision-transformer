@@ -1,4 +1,4 @@
-# GViT: Gaussian Tokens for Lesion Localisation
+# GViT: Explainable GI Medical Imaging with a Gaussian Vision Transformer
 
 A pre-registered evaluation of a Gaussian Vision Transformer on endoscopy images, colonoscopy video and 3D CT.
 
@@ -172,7 +172,7 @@ Suggested layout: keep the scripts in the root, because several of them load the
 Tested with Python 3.8.10 on Linux and NVIDIA RTX A4000 GPUs.
 
 ```bash
-git clone https://github.com/Rounak-UAlbertaCS/gvit-gaussian-tokens.git gvit && cd gvit
+git clone https://github.com/Rounak-UAlbertaCS/explainable-GI-medical-imaging-gaussian-vision-transformer.git gvit && cd gvit
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 ```
