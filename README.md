@@ -325,7 +325,7 @@ The code for Studies 1-26 is not in this repository yet; it will go under `studi
 
 ```bibtex
 @misc{mazumder_gvit_2026,
-  title        = {GViT: Gaussian Tokens for Lesion Localisation},
+  title        = {GViT: Explainable GI Medical Imaging with a Gaussian Vision Transformer},
   author       = {Mazumder, Rounak},
   year         = {2026},
   howpublished = {GitHub repository},
